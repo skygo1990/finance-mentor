@@ -1,0 +1,74 @@
+# =============================================================================
+# 个人财务数据保护（重要！）
+#
+# state/ 目录会随学习进度积累真实个人财务数据。
+# 默认排除所有不属于"模板"的文件，防止意外提交个人隐私。
+# =============================================================================
+
+# 排除所有 state/ 下的非模板文件
+state/*
+# 但保留 progress.md 模板（初始版本）
+!state/progress.md
+# 保留任何用户特意标记为模板的文件
+!state/*.template.md
+!state/README.md
+!state/.gitkeep
+
+# 入学诊断答案（含个人金融知识水平）
+**/entry-diagnostic-answers.md
+**/entry-diagnostic-answers-*.md
+
+# 个人投资日记
+**/journals/
+**/investment-journal-*.md
+!**/investment-journal-template.md
+
+# 季度复盘（含真实财务数据）
+**/quarterly-reviews/
+**/quarterly-review-*.md
+!**/quarterly-review-template.md
+
+# 财务体检报告
+**/financial-checkup-*.md
+**/personal-financial-*.md
+
+# 任何标注为 private 的文件
+**/*-private.md
+**/*.private.*
+**/private/
+
+# =============================================================================
+# 通用忽略
+# =============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+*.orig
+
+# Temp files
+*.tmp
+*.temp
+
+# Archive files (don't commit packages)
+*.tar.gz
+*.zip
+*.tar
+*.tgz
